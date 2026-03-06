@@ -1,0 +1,13 @@
+﻿etapa,n
+Registros totales cargados del RIS,29131
+Duplicados eliminados (DOI exacto),6
+Duplicados eliminados (título fuzzy),21
+Registros tras deduplicación,29104
+EXCLUIDOS (total),9300
+  — Año fuera de rango,116
+  — Tipo documental inadecuado,276
+  — Contaminante fuera de foco,7830
+  — Tipo de estudio fuera de foco,6728
+INCLUIDOS ALTA relevancia,10102
+INCLUIDOS MEDIA relevancia,378
+PRIORIDAD BAJA (revisar manualmente),9324
